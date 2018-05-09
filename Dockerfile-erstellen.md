@@ -2,9 +2,8 @@ Datei erstellen und mit Editor öffnen
 vi Dockerfile  
 
 
-`# Baut auf bereits vorhandenes File auf  
-FROM ubuntu  
-# Verwalter  
+` Baut auf bereits vorhandenes File auf  
+FROM ubuntu    
 MAINTAINER tobias.bechtold@smail.inf.h-brs.de  
 
 RUN apt-get update
